@@ -1,0 +1,33 @@
+# --- Licensed data: never commit (LSEG/Refinitiv terms) ---
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+*.xlsx
+*.parquet
+*.feather
+*.h5
+*.pkl
+*.joblib
+
+# --- Model outputs (large; regenerate from code) ---
+results/models/
+results/shap/
+results/cache/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+~$*

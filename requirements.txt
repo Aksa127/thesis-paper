@@ -1,0 +1,28 @@
+# Core
+numpy
+pandas
+pyarrow
+scipy
+statsmodels          # OLS, Newey-West, Diebold-Mariano / Clark-West helpers
+scikit-learn         # RF, Extra Trees, Elastic Net, permutation importance
+
+# Black-box models
+xgboost
+lightgbm
+catboost
+torch                # NN1-NN3 (GKX-style)
+
+# Glass box
+interpret            # ExplainableBoostingRegressor (EBM)
+
+# XAI
+shap                 # TreeSHAP, DeepSHAP, SHAP interaction values
+PyALE                # accumulated local effects
+lime                 # secondary (appendix)
+
+# Regimes
+hmmlearn             # Gaussian HMM for RQ3 regimes
+
+# Plotting / notebooks
+matplotlib
+jupyterlab
