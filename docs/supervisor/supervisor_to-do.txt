@@ -1,0 +1,24 @@
+to-do 
+- explore cara lain selain SHAP dan LIME untuk xAI
+- xAI ada hubungan dengan model yang dipilih
+- cek pengertian konseptual apakah glass box bagian dari xAI atau apakah karakteristik dari modelnya
+- XGBoost punya Explainable Boosting Machine (EBM) -> glass box
+- jika glass box bukan dari bagian dari xAI, pakai SHAP dan LIME
+
+glass box vs black box
+- glass box: dapat dijelaskan ke bisnis user kenapa AI bisa mencapai kesimpulan tertentu
+- contoh: RF itu black box, tidak hanya neural net. semua yang ensemble itu black box
+
+- black box: kita tidak bisa menjelaskan bagaimana AI bisa mencapai kesimpulan tertentu
+
+next step:
+- per dalam pengertian konseptual dari xAI
+- apakah konsep glass box bagian dari xAI
+- cek jika ada jurnal/paper terdahulu yang membahas xAI untuk asset pricing model -> perbanyak referensi (sebanyak-banyaknya, biasanya 25-30)
+- buat onedrive untuk semua data
+- konfirmasi akses ke refinitiv: cek apabila sesuai dengan yang dibutuhkan
+- bisa mulai kerjakan bab 1
+
+next milestone
+- bahas hasil bab 1
+- bahas pembuatan bab 2
